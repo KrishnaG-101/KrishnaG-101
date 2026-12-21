@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 470" role="img" aria-labelledby="title desc">
-<title id="title">Krishna Gelra · GitHub activity from 2025-12-21 to 2026-12-20</title>
-<desc id="desc">378 contributions across 92 active days. Longest run of 7 days. Building height scales with the square root of the weekly total above each column of daily squares.</desc>
+<title id="title">Krishna Gelra · GitHub activity from 2025-12-21 to 2026-12-21</title>
+<desc id="desc">381 contributions across 92 active days. Longest run of 7 days. Building height scales with the square root of the weekly total above each column of daily squares.</desc>
 <defs>
   <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#050b09"/><stop offset=".35" stop-color="#081912"/><stop offset=".61" stop-color="#103628"/><stop offset=".62" stop-color="#07100d"/></linearGradient>
   <linearGradient id="facade" x2="0" y2="1"><stop stop-color="#32d484"/><stop offset="1" stop-color="#105639"/></linearGradient>
@@ -21,8 +21,8 @@ text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;fill:#a8c
 </style>
 <rect width="1080" height="470" rx="14" fill="url(#sky)"/>
 <path d="M30 94H1050" stroke="#214535"/>
-<text x="1046" y="57" text-anchor="end">21 Dec 2025 – 20 Dec 2026</text>
-<text class="num" x="34" y="46">378</text><text x="34" y="74">contributions</text>
+<text x="1046" y="57" text-anchor="end">21 Dec 2025 – 21 Dec 2026</text>
+<text class="num" x="34" y="46">381</text><text x="34" y="74">contributions</text>
 <text class="num" x="295" y="46">92</text><text x="295" y="74">active days</text>
 <text class="num" x="525" y="46">7</text><text x="525" y="74">days in a row</text>
 <use href="#star" x="630" y="159" class="lamp" style="animation-delay:-0.0s"/>
@@ -343,11 +343,12 @@ text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;fill:#a8c
 <rect x="1" y="-44" width="10" height="44" fill="url(#windows)"/>
 <path fill="#0b4731" d="M12 0v-44l4 -3v44z"/><path fill="#8bffc0" d="M0 -44l4 -3h12l-4 3z"/>
 </g></g>
-<g transform="translate(1024 289)"><title>Week of 2026-12-20 · 6</title>
+<g transform="translate(1024 289)"><title>Week of 2026-12-20 · 9</title>
 <g class="tower" style="animation-delay:-9620ms">
-<rect y="-49" width="12" height="49" fill="url(#facade)"/>
-<rect x="1" y="-49" width="10" height="49" fill="url(#windows)"/>
-<path fill="#0b4731" d="M12 0v-49l4 -3v49z"/><path fill="#8bffc0" d="M0 -49l4 -3h12l-4 3z"/>
+<rect y="-60" width="12" height="60" fill="url(#facade)"/>
+<rect x="1" y="-60" width="10" height="60" fill="url(#windows)"/>
+<path fill="#0b4731" d="M12 0v-60l4 -3v60z"/><path fill="#8bffc0" d="M0 -60l4 -3h12l-4 3z"/>
+<path d="M7 -62v-13" stroke="#59dc9b" stroke-width="2"/><circle class="lamp" cx="7" cy="-75" r="2.8" fill="#baffba"/>
 </g></g>
 <path stroke="#53eb96" d="M32 289H1048"/>
 <rect x="36" y="304" width="16" height="16" rx="2" fill="#155538"><title>2025-12-21 · 1</title></rect>
@@ -726,5 +727,6 @@ text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;fill:#a8c
 <rect x="1005" y="380" width="16" height="16" rx="2" fill="#13261f"><title>2026-12-17 · 0</title></rect>
 <rect x="1005" y="399" width="16" height="16" rx="2" fill="#13261f"><title>2026-12-18 · 0</title></rect>
 <rect x="1005" y="418" width="16" height="16" rx="2" fill="#1c8c54"><title>2026-12-19 · 5</title></rect>
-<rect x="1024" y="304" width="16" height="16" rx="2" fill="#1c8c54"><title>2026-12-20 · 6</title></rect>
+<rect x="1024" y="304" width="16" height="16" rx="2" fill="#40d27c"><title>2026-12-20 · 9</title></rect>
+<rect x="1024" y="323" width="16" height="16" rx="2" fill="#13261f"><title>2026-12-21 · 0</title></rect>
 </svg>
