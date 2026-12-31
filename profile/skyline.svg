@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 470" role="img" aria-labelledby="title desc">
-<title id="title">Krishna Gelra · GitHub activity from 2025-12-28 to 2026-12-30</title>
+<title id="title">Krishna Gelra · GitHub activity from 2025-12-28 to 2026-12-31</title>
 <desc id="desc">379 contributions across 91 active days. Longest run of 7 days. Building height scales with the square root of the weekly total above each column of daily squares.</desc>
 <defs>
   <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#050b09"/><stop offset=".35" stop-color="#081912"/><stop offset=".61" stop-color="#103628"/><stop offset=".62" stop-color="#07100d"/></linearGradient>
@@ -21,7 +21,7 @@ text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;fill:#a8c
 </style>
 <rect width="1080" height="470" rx="14" fill="url(#sky)"/>
 <path d="M30 94H1050" stroke="#214535"/>
-<text x="1046" y="57" text-anchor="end">28 Dec 2025 – 30 Dec 2026</text>
+<text x="1046" y="57" text-anchor="end">28 Dec 2025 – 31 Dec 2026</text>
 <text class="num" x="34" y="46">379</text><text x="34" y="74">contributions</text>
 <text class="num" x="295" y="46">91</text><text x="295" y="74">active days</text>
 <text class="num" x="525" y="46">7</text><text x="525" y="74">days in a row</text>
@@ -725,4 +725,5 @@ text{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace;fill:#a8c
 <rect x="1024" y="323" width="16" height="16" rx="2" fill="#13261f"><title>2026-12-28 · 0</title></rect>
 <rect x="1024" y="342" width="16" height="16" rx="2" fill="#13261f"><title>2026-12-29 · 0</title></rect>
 <rect x="1024" y="361" width="16" height="16" rx="2" fill="#13261f"><title>2026-12-30 · 0</title></rect>
+<rect x="1024" y="380" width="16" height="16" rx="2" fill="#13261f"><title>2026-12-31 · 0</title></rect>
 </svg>
